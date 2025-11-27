@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani Welfare - Transforming Lives Through Compassion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'saylani-blue': '#1e3a8a',
+                        'saylani-green': '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .animate-fadeInUp { animation: fadeInUp 1s ease-out; }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #1e3a8a 0%, #10b981 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(30, 58, 138, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-green-50">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-gradient-to-br from-blue-900 to-green-600 rounded-lg flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold text-blue-900">Saylani Welfare</h1>
+                        <p class="text-xs text-gray-600">International Trust</p>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-blue-900 font-medium transition-colors">Home</a>
+                    <a href="#impact" class="text-gray-700 hover:text-blue-900 font-medium transition-colors">Our Impact</a>
+                    <a href="#programs" class="text-gray-700 hover:text-blue-900 font-medium transition-colors">Programs</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-blue-900 font-medium transition-colors">Stories</a>
+                    <button onclick="scrollToDonate()" class="bg-gradient-to-r from-blue-900 to-green-600 text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg transition-all transform hover:scale-105">
+                        Donate Now
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-blue-900 via-blue-800 to-green-700 opacity-90"></div>
+        <div class="absolute inset-0" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200&q=80'); background-size: cover; background-position: center; opacity: 0.2;"></div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-4xl mx-auto text-center animate-fadeInUp">
+                <h2 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                    Transforming Lives<br/>
+                    <span class="text-green-400">Through Compassion</span>
+                </h2>
+                <p class="text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
+                    Join us in our mission to provide food, education, healthcare, and hope to millions across Pakistan
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <button onclick="scrollToDonate()" class="group relative bg-green-500 text-white px-10 py-4 rounded-full text-lg font-bold hover:bg-green-600 transition-all transform hover:scale-105 animate-bounce hover:animate-none shadow-2xl">
+                        <span class="relative z-10">🤲 Donate Now</span>
+                        <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 rounded-full transition-opacity"></div>
+                    </button>
+                    <button class="bg-white/20 backdrop-blur-sm text-white px-10 py-4 rounded-full text-lg font-semibold hover:bg-white/30 transition-all border-2 border-white">
+                        Watch Our Story
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 animate-float">
+            <div class="w-20 h-20 bg-green-500/20 rounded-full blur-xl"></div>
+        </div>
+        <div class="absolute bottom-20 right-10 animate-float" style="animation-delay: 1s;">
+            <div class="w-32 h-32 bg-blue-500/20 rounded-full blur-xl"></div>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section id="impact" class="py-20 bg-white relative">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-5xl font-bold gradient-text mb-4">Our Impact in Numbers</h3>
+                <p class="text-gray-600 text-lg">Real change, measurable results</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Stat 1 -->
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8 text-center transform hover:scale-105 transition-all shadow-lg hover:shadow-2xl">
+                    <div class="w-16 h-16 bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </div>
+                    <div class="counter text-5xl font-bold text-blue-900 mb-2" data-target="2500000">45,000</div>
+                    <p class="text-gray-700 font-semibold text-lg">Meals Served Daily </p>
+                    <p class="text-sm text-gray-500 mt-2">Across 150+ Dastarkhwan centers</p>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-8 text-center transform hover:scale-105 transition-all shadow-lg hover:shadow-2xl">
+                    <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 14l9-5-9-5-9 5 9 5z"></path>
+                            <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"></path>
+                        </svg>
+                    </div>
+                    <div class="counter text-5xl font-bold text-green-700 mb-2" data-target="125000">12,500</div>
+                    <p class="text-gray-700 font-semibold text-lg">Students Trained </p>
+                    <p class="text-sm text-gray-500 mt-2">In IT, vocational & religious education</p>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="bg-gradient-to-br from-red-50 to-red-100 rounded-2xl p-8 text-center transform hover:scale-105 transition-all shadow-lg hover:shadow-2xl">
+                    <div class="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="counter text-5xl font-bold text-red-700 mb-2" data-target="450000">8,300</div>
+                    <p class="text-gray-700 font-semibold text-lg">Blood Units Donated </p>
+                    <p class="text-sm text-gray-500 mt-2">Saving lives every single day</p>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl p-8 text-center transform hover:scale-105 transition-all shadow-lg hover:shadow-2xl">
+                    <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="counter text-5xl font-bold text-purple-700 mb-2" data-target="8500000"> 150,000</div>
+                    <p class="text-gray-700 font-semibold text-lg">Lives Impacted</p>
+                    <p class="text-sm text-gray-500 mt-2">Across Pakistan & internationally</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-5xl font-bold gradient-text mb-4">Our Key Programs</h3>
+                <p class="text-gray-600 text-lg">Empowering communities through comprehensive welfare initiatives</p>
+            </div>
+
+      
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Program 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group">
+                    <div class="h-48 bg-gradient-to-br from-blue-900 to-blue-600 relative overflow-hidden">
+                        <img src="data:image/jpeg;base64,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" alt="Dastarkhwan" class="w-full h-full object-cover opacity-30">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <svg class="w-20 h-20 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-bold text-gray-900 mb-3">Dastarkhwan</h4>
+                        <p class="text-gray-600 mb-4">Free meals for the needy at 150+ locations. No one sleeps hungry in our community.</p>
+                        <button class="text-blue-900 font-semibold hover:text-blue-700 transition-colors flex items-center group-hover:translate-x-2 transition-transform">
+                            Learn More 
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group">
+                    <div class="h-48 bg-gradient-to-br from-green-600 to-green-400 relative overflow-hidden">
+                        <img src="https://worldbank.scene7.com/is/image/worldbankprod/Digital-Pathways-AI-Education-Day-780x439?wid=780&hei=439&qlt=85,0&resMode=sharp" alt="Education" class="w-full h-full object-cover opacity-30">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <svg class="w-20 h-20 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 14l9-5-9-5-9 5 9 5z"></path>
+                                <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-bold text-gray-900 mb-3">Education (SMIT)</h4>
+                        <p class="text-gray-600 mb-4">Free IT training, vocational courses, and religious education for youth empowerment.</p>
+                        <button class="text-green-700 font-semibold hover:text-green-600 transition-colors flex items-center group-hover:translate-x-2 transition-transform">
+                            Learn More> 
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group">
+                    <div class="h-48 bg-gradient-to-br from-red-600 to-red-400 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1615461066159-fea0960485d5?w=400&q=80" alt="Blood Bank" class="w-full h-full object-cover opacity-30">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <svg class="w-20 h-20 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-bold text-gray-900 mb-3">Blood Bank</h4>
+                        <p class="text-gray-600 mb-4">24/7 free blood service. Every drop counts in saving precious lives.</p>
+                        <button class="text-red-600 font-semibold hover:text-red-500 transition-colors flex items-center group-hover:translate-x-2 transition-transform">
+                            Learn More 
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-blue-500 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-green-500 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-5xl font-bold gradient-text mb-4">Success Stories</h3>
+                <p class="text-gray-600 text-lg">Real voices from Quetta SMIT graduates</p>
+            </div>
+
+            <div class="max-w-5xl mx-auto relative">
+                <!-- Testimonial Carousel -->
+                <div id="testimonialCarousel" class="relative">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="bg-gradient-to-br from-blue-50 to-green-50 rounded-3xl p-8 md:p-12 shadow-2xl testimonial-card">
+                            <div class="flex flex-col md:flex-row items-center gap-8">
+                                <div class="flex-shrink-0">
+                                    <div class="w-32 h-32 rounded-full bg-gradient-to-br from-blue-900 to-green-600 flex items-center justify-center text-white text-4xl font-bold">
+                                        AH
+                                    </div>
+                                </div>
+                                <div class="flex-1 text-center md:text-left">
+                                    <div class="text-yellow-500 flex justify-center md:justify-start mb-4">
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    </div>
+                                    <p class="text-gray-700 text-lg italic mb-6">"SMIT changed my life completely. From knowing nothing about computers to becoming a full-stack developer, this journey has been incredible. Now I'm working at a tech company and supporting my family."</p>
+                                    <h5 class="text-xl font-bold text-gray-900">Ahmed Hassan</h5>
+                                    <p class="text-gray-600">Web Developer, Class of 2023</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-slide">
+                        <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-3xl p-8 md:p-12 shadow-2xl testimonial-card">
+                            <div class="flex flex-col md:flex-row items-center gap-8">
+                                <div class="flex-shrink-0">
+                                    <div class="w-32 h-32 rounded-full bg-gradient-to-br from-purple-600 to-pink-600 flex items-center justify-center text-white text-4xl font-bold">
+                                        FK
+                                    </div>
+                                </div>
+                                <div class="flex-1 text-center md:text-left">
+                                    <div class="text-yellow-500 flex justify-center md:justify-start mb-4">
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    </div>
+                                    <p class="text-gray-700 text-lg italic mb-6">"The graphic design course opened doors I never imagined. I started my own freelancing business and now work with clients from around the world. Thank you SMIT for believing in me!"</p>
+                                    <h5 class="text-xl font-bold text-gray-900">Fatima Khan</h5>
+                                    <p class="text-gray-600">Graphic Designer, Class of 2024</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-slide">
+                        <div class="bg-gradient-to-br from-orange-50 to-yellow-50 rounded-3xl p-8 md:p-12 shadow-2xl testimonial-card">
+                            <div class="flex flex-col md:flex-row items-center gap-8">
+                                <div class="flex-shrink-0">
+                                    <div class="w-32 h-32 rounded-full bg-gradient-to-br from-orange-600 to-yellow-600 flex items-center justify-center text-white text-4xl font-bold">
+                                        MA
+                                    </div>
+                                </div>
+                                <div class="flex-1 text-center md:text-left">
+                                    <div class="text-yellow-500 flex justify-center md:justify-start mb-4">
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    </div>
+                                    <p class="text-gray-700 text-lg italic mb-6">"SMIT's mobile app development course gave me the skills to build my dream app. Today, my app has over 10,000 downloads and I'm working on expanding it further. Alhamdulillah!"</p>
+                                    <h5 class="text-xl font-bold text-gray-900">Muhammad Ali</h5>
+                                    <p class="text-gray-600">App Developer, Class of 2023</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="flex justify-center gap-4 mt-8">
+                    <button id="prevBtn" class="bg-blue-900 hover:bg-blue-800 text-white rounded-full p-4 transition-all shadow-lg hover:shadow-xl">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                        </svg>
+                    </button>
+                    <button id="nextBtn" class="bg-blue-900 hover:bg-blue-
+                     
